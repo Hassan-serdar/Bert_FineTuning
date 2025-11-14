@@ -34,5 +34,3 @@ The model returns:
 - Transformers (HuggingFace)
 - PyTorch
 - SciPy
-git clone https://github.com/<your-username>/Bert_FineTuning.git
-cd Bert_FineTuning
